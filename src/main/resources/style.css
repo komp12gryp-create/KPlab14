@@ -1,0 +1,82 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f0f2f5;
+}
+
+.title-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-background-color: #3f8efc;
+    -fx-text-fill: white;
+    -fx-max-width: Infinity;
+    -fx-alignment: CENTER;
+}
+
+.form-panel {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #dcdcdc;
+    -fx-border-width: 0 0 0 1;
+}
+
+.form-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.filter-bar {
+    -fx-padding: 4 0 4 0;
+}
+
+.status-bar {
+    -fx-background-color: #e8e8e8;
+    -fx-text-fill: #555555;
+    -fx-font-size: 12px;
+    -fx-border-color: #dcdcdc;
+    -fx-border-width: 1 0 0 0;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #e0e0e0;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #cce0ff;
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+}
+
+.text-field:focused {
+    -fx-border-color: #3f8efc;
+}
+
+.button {
+    -fx-background-color: #3f8efc;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 4;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #2f6edc;
+}
+
+.button:pressed {
+    -fx-background-color: #1f5ecc;
+}
